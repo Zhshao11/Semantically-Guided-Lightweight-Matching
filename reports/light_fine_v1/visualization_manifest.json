@@ -1,0 +1,62 @@
+{
+  "fixed_indices": [
+    2,
+    18,
+    23,
+    25,
+    34,
+    59
+  ],
+  "pairs": [
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "candidate_id": 33826,
+      "path": "runs/light_fine_v1/examples/fine_case_0002.png",
+      "selection": "first fitting candidate, fixed previous six pair order",
+      "GT_outside_display": false
+    },
+    {
+      "index": 18,
+      "pair_id": "osdataset/256/val/19",
+      "candidate_id": 36002,
+      "path": "runs/light_fine_v1/examples/fine_case_0018.png",
+      "selection": "first fitting candidate, fixed previous six pair order",
+      "GT_outside_display": false
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "candidate_id": 33857,
+      "path": "runs/light_fine_v1/examples/fine_case_0023.png",
+      "selection": "first fitting candidate, fixed previous six pair order",
+      "GT_outside_display": false
+    },
+    {
+      "index": 25,
+      "pair_id": "osdataset/256/val/26",
+      "candidate_id": 33858,
+      "path": "runs/light_fine_v1/examples/fine_case_0025.png",
+      "selection": "first fitting candidate, fixed previous six pair order",
+      "GT_outside_display": false
+    },
+    {
+      "index": 34,
+      "pair_id": "osdataset/256/val/35",
+      "candidate_id": 33921,
+      "path": "runs/light_fine_v1/examples/fine_case_0034.png",
+      "selection": "first fitting candidate, fixed previous six pair order",
+      "GT_outside_display": false
+    },
+    {
+      "index": 59,
+      "pair_id": "osdataset/256/val/60",
+      "candidate_id": 33826,
+      "path": "runs/light_fine_v1/examples/fine_case_0059.png",
+      "selection": "first fitting candidate, fixed previous six pair order",
+      "GT_outside_display": false
+    }
+  ],
+  "selection_before_current_results": true,
+  "no_outcome_selection": true
+}

@@ -1,0 +1,104 @@
+{
+  "targets": {
+    "SR5_target": 0.6,
+    "median_ms_max": 15.0,
+    "allocated_MiB_max": 128.0,
+    "long_term_reference_SR5": 0.6544,
+    "meaning": "development targets, not promised observations; pretraining gate uses measured complete variant latency and peak; no change to baseline hard resource ceiling"
+  },
+  "results": [
+    {
+      "group": "T05",
+      "stage": "baseline",
+      "median_ms": 9.336435061413795,
+      "peak_allocated_MiB": 41.11474609375,
+      "round_medians_ms": [
+        9.3279629945755,
+        9.096933994442225,
+        9.422097995411605
+      ],
+      "parameters": 37219,
+      "local_parameters": 513,
+      "SR3": 0.32563025210084034,
+      "SR5": 0.5168067226890757,
+      "RMSE_median_px": 4.8306293563098395,
+      "RMSE_P90_px": 13.830698995857903,
+      "failures5": 460,
+      "solver_failures": 0,
+      "inside_mean_error_px": 3.300206082055073,
+      "latency_within_budget": true,
+      "memory_within_budget": true,
+      "SR5_target_reached": false
+    },
+    {
+      "group": "original",
+      "stage": "trained",
+      "median_ms": 9.177259460557252,
+      "peak_allocated_MiB": 41.11474609375,
+      "round_medians_ms": [
+        9.176134481094778,
+        9.189735457766801,
+        9.171953483019024
+      ],
+      "parameters": 37219,
+      "local_parameters": 513,
+      "SR3": 0.31932773109243695,
+      "SR5": 0.5189075630252101,
+      "RMSE_median_px": 4.74311394062561,
+      "RMSE_P90_px": 12.664961361316418,
+      "failures5": 458,
+      "solver_failures": 0,
+      "inside_mean_error_px": 3.290523649460177,
+      "latency_within_budget": true,
+      "memory_within_budget": true,
+      "SR5_target_reached": false
+    },
+    {
+      "group": "adapter_A",
+      "stage": "trained",
+      "median_ms": 9.817641985137016,
+      "peak_allocated_MiB": 43.732421875,
+      "round_medians_ms": [
+        9.874831011984497,
+        9.888284024782479,
+        9.705241012852639
+      ],
+      "parameters": 38307,
+      "local_parameters": 1601,
+      "SR3": 0.32037815126050423,
+      "SR5": 0.5241596638655462,
+      "RMSE_median_px": 4.728191547279391,
+      "RMSE_P90_px": 12.937326436641857,
+      "failures5": 453,
+      "solver_failures": 0,
+      "inside_mean_error_px": 3.282735502182549,
+      "latency_within_budget": true,
+      "memory_within_budget": true,
+      "SR5_target_reached": false
+    },
+    {
+      "group": "complete",
+      "stage": "trained",
+      "median_ms": 11.825915484223515,
+      "peak_allocated_MiB": 49.85009765625,
+      "round_medians_ms": [
+        10.386915586423129,
+        11.865612992551178,
+        12.074856436811388
+      ],
+      "parameters": 48749,
+      "local_parameters": 12043,
+      "SR3": 0.20588235294117646,
+      "SR5": 0.4495798319327731,
+      "RMSE_median_px": 5.493298987049355,
+      "RMSE_P90_px": 14.000360546575457,
+      "failures5": 524,
+      "solver_failures": 0,
+      "inside_mean_error_px": 4.96983406581623,
+      "latency_within_budget": true,
+      "memory_within_budget": true,
+      "SR5_target_reached": false
+    }
+  ],
+  "no_test": true
+}

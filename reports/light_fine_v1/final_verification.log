@@ -1,0 +1,17 @@
+replayed 200
+replayed 400
+replayed 600
+replayed 800
+{
+  "passed": true,
+  "all952_four_group_geometry_and_independent_probes_replayed": true,
+  "all_original_candidate_IDs_sources_scores_masks_retained": true,
+  "same_actual_support_hits": 45974,
+  "all4_training_streams_independently_recomputed": true,
+  "all_encoders_coarse_and_BN_exactly_frozen": true,
+  "complete_max_residual_axis_px": 1.0,
+  "complete_outputs_outside_original_convex_support_tolerance1e5": 0,
+  "original_actual_architecture_saved": true,
+  "no_test": true,
+  "source_sha256": "96ed618b7c95464359a210e988367691863de39a74c5a1c1817ad9a1f73aab09"
+}

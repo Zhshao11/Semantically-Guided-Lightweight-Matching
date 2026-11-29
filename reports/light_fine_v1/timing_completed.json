@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "order": [
+    {
+      "round": 1,
+      "stage": "trained",
+      "group": "complete"
+    },
+    {
+      "round": 1,
+      "stage": "trained",
+      "group": "adapter_A"
+    },
+    {
+      "round": 1,
+      "stage": "baseline",
+      "group": "original"
+    },
+    {
+      "round": 1,
+      "stage": "trained",
+      "group": "original"
+    },
+    {
+      "round": 2,
+      "stage": "trained",
+      "group": "original"
+    },
+    {
+      "round": 2,
+      "stage": "trained",
+      "group": "complete"
+    },
+    {
+      "round": 2,
+      "stage": "baseline",
+      "group": "original"
+    },
+    {
+      "round": 2,
+      "stage": "trained",
+      "group": "adapter_A"
+    },
+    {
+      "round": 3,
+      "stage": "trained",
+      "group": "original"
+    },
+    {
+      "round": 3,
+      "stage": "trained",
+      "group": "complete"
+    },
+    {
+      "round": 3,
+      "stage": "baseline",
+      "group": "original"
+    },
+    {
+      "round": 3,
+      "stage": "trained",
+      "group": "adapter_A"
+    }
+  ],
+  "three_rounds": true,
+  "fresh_process_every_round": true
+}

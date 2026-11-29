@@ -1,0 +1,129 @@
+{
+  "original": {
+    "parameters": 37219,
+    "local_parameters": 513,
+    "actual_local_structure": "LocalCorrelation(\n  (project): Linear(in_features=16, out_features=32, bias=False)\n)",
+    "local_parameter_shapes": {
+      "log_temperature": [],
+      "project.weight": [
+        32,
+        16
+      ]
+    }
+  },
+  "adapter_A": {
+    "parameters": 38307,
+    "local_parameters": 1601,
+    "actual_local_structure": "LightFine(\n  (project): Linear(in_features=16, out_features=32, bias=False)\n  (optical_adapter): TokenAdapter(\n    (first): Linear(in_features=16, out_features=16, bias=True)\n    (last): Linear(in_features=16, out_features=16, bias=True)\n  )\n  (sar_adapter): TokenAdapter(\n    (first): Linear(in_features=16, out_features=16, bias=True)\n    (last): Linear(in_features=16, out_features=16, bias=True)\n  )\n)",
+    "local_parameter_shapes": {
+      "log_temperature": [],
+      "project.weight": [
+        32,
+        16
+      ],
+      "optical_adapter.first.weight": [
+        16,
+        16
+      ],
+      "optical_adapter.first.bias": [
+        16
+      ],
+      "optical_adapter.last.weight": [
+        16,
+        16
+      ],
+      "optical_adapter.last.bias": [
+        16
+      ],
+      "sar_adapter.first.weight": [
+        16,
+        16
+      ],
+      "sar_adapter.first.bias": [
+        16
+      ],
+      "sar_adapter.last.weight": [
+        16,
+        16
+      ],
+      "sar_adapter.last.bias": [
+        16
+      ]
+    }
+  },
+  "complete": {
+    "parameters": 48749,
+    "local_parameters": 12043,
+    "actual_local_structure": "LightFine(\n  (project): Linear(in_features=16, out_features=32, bias=False)\n  (optical_adapter): TokenAdapter(\n    (first): Linear(in_features=16, out_features=16, bias=True)\n    (last): Linear(in_features=16, out_features=16, bias=True)\n  )\n  (sar_adapter): TokenAdapter(\n    (first): Linear(in_features=16, out_features=16, bias=True)\n    (last): Linear(in_features=16, out_features=16, bias=True)\n  )\n  (context): Sequential(\n    (0): Linear(in_features=153, out_features=32, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=32, out_features=32, bias=True)\n  )\n  (cost): Sequential(\n    (0): Linear(in_features=128, out_features=32, bias=True)\n    (1): ReLU()\n    (2): Linear(in_features=32, out_features=1, bias=True)\n  )\n  (residual): Linear(in_features=32, out_features=9, bias=True)\n)",
+    "local_parameter_shapes": {
+      "log_temperature": [],
+      "project.weight": [
+        32,
+        16
+      ],
+      "optical_adapter.first.weight": [
+        16,
+        16
+      ],
+      "optical_adapter.first.bias": [
+        16
+      ],
+      "optical_adapter.last.weight": [
+        16,
+        16
+      ],
+      "optical_adapter.last.bias": [
+        16
+      ],
+      "sar_adapter.first.weight": [
+        16,
+        16
+      ],
+      "sar_adapter.first.bias": [
+        16
+      ],
+      "sar_adapter.last.weight": [
+        16,
+        16
+      ],
+      "sar_adapter.last.bias": [
+        16
+      ],
+      "context.0.weight": [
+        32,
+        153
+      ],
+      "context.0.bias": [
+        32
+      ],
+      "context.2.weight": [
+        32,
+        32
+      ],
+      "context.2.bias": [
+        32
+      ],
+      "cost.0.weight": [
+        32,
+        128
+      ],
+      "cost.0.bias": [
+        32
+      ],
+      "cost.2.weight": [
+        1,
+        32
+      ],
+      "cost.2.bias": [
+        1
+      ],
+      "residual.weight": [
+        9,
+        32
+      ],
+      "residual.bias": [
+        9
+      ]
+    }
+  }
+}

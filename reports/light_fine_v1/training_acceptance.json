@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "epochs": 4,
+  "updates_per_group": 7912,
+  "train_pairs": 7912,
+  "same_candidates_windows_supervision_and_augmentation_stream": true,
+  "all_encoder_coarse_and_BN_frozen": true,
+  "frozen_sha256": {
+    "original": "c656c5aabdf9481e56e4bb5a730f65127286e2d11ac2c90a943ebb56a4f18162",
+    "adapter_A": "c656c5aabdf9481e56e4bb5a730f65127286e2d11ac2c90a943ebb56a4f18162",
+    "complete": "c656c5aabdf9481e56e4bb5a730f65127286e2d11ac2c90a943ebb56a4f18162"
+  },
+  "fixed_last_epoch4": true,
+  "wall_seconds": 1113.120748471003,
+  "source_sha256": {
+    "sglm/light_fine.py": "66d98c816be7f9aa5fc7c2e163fbd290de8e6aadf19c243ecc747c0c39f368e1",
+    "scripts/train_light_fine.py": "30faefaad05f65c2546928725bf71dd34d1b2cebbcf8d03161f7b1d0373b13e3",
+    "configs/light_fine_v1.json": "6d8c4dd9dc60bc6462d3b4be417b64956276fff4d7de040d73fecf44e787316f",
+    "sglm/heatmap_supervision.py": "42815a204962b0fa39b828ba1c4f536819db1a983ba75bb8cb8ab9a222e4dd12",
+    "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f"
+  },
+  "git_revision": "142fe834b34d53d6ed48a759992f2555a5fbf91b",
+  "no_test": true
+}

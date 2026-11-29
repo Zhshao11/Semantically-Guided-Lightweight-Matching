@@ -64,3 +64,19 @@ def test_straight_through_does_not_enter_inference():
     packet=m.tokens(*args);peak=result['peak_index'];point=args[3]+2*packet['delta'][peak]
     assert torch.allclose(result['target'],point+result['residual_xy'])
     assert torch.equal(result['valid'],packet['qvalid'][:,4]&packet['kvalid'].any(-1))
+
+
+def test_known_target_peak_xy_direction_and_input_pixel_units():
+    model=LightFine('complete').eval()
+    with torch.no_grad():
+        model.project.weight.zero_();model.project.weight[:16].copy_(torch.eye(16))
+    yy,xx=torch.meshgrid(torch.arange(-3,4),torch.arange(-3,4),indexing='ij')
+    delta=torch.stack([xx,yy],-1).reshape(49,2).float()
+    for peak,expected_offset in [(10,[0.,-4.]),(26,[4.,0.])]:
+        q=torch.zeros(1,9,16);q[:,:,0]=1
+        k=torch.zeros(1,49,16);k[:,:,1]=1;k[:,peak]=0;k[:,peak,0]=1
+        center=torch.tensor([[127.5,95.5]])
+        packet=dict(q=q,k=k,qvalid=torch.ones(1,9,dtype=torch.bool),kvalid=torch.ones(1,49,dtype=torch.bool),delta=delta,centers=center)
+        result=model.from_tokens(packet)
+        assert int(result['peak_index'][0])==peak
+        assert torch.allclose(result['target'],center+torch.tensor(expected_offset),atol=1e-6)

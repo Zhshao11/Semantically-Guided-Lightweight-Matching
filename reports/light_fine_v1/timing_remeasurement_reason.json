@@ -1,0 +1,6 @@
+{
+  "reason": "First pass overlapped fixed-example Matplotlib CPU export; repeat full fixed schedule after exports have finished, not selected by latency or accuracy",
+  "first_pass_private_path": "runs/light_fine_v1/timing_pass_with_plot_export",
+  "all3rounds_repeated": true,
+  "protocol_unchanged": true
+}

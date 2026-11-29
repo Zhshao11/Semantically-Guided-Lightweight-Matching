@@ -7,7 +7,7 @@ from sglm.experiment_io import require_exclusive_gpu,write_csv
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--root',required=True);ap.add_argument('--group',choices=['original','adapter_A','complete'],required=True)
-    ap.add_argument('--stage',choices=['initial','trained'],required=True);ap.add_argument('--round',type=int,required=True);a=ap.parse_args()
+    ap.add_argument('--stage',choices=['initial','baseline','trained'],required=True);ap.add_argument('--round',type=int,required=True);a=ap.parse_args()
     p=json.loads(Path('configs/light_fine_v1.json').read_text());spec=p['timing'];out=Path(p['report']);out.mkdir(parents=True,exist_ok=True)
     uuid=spec['gpu_uuid']
     def query(args):return subprocess.run(['nvidia-smi',*args],check=True,capture_output=True,text=True).stdout
@@ -19,7 +19,7 @@ def main():
     from sglm.t02.data import AffinePairs256
     from sglm.evaluation import estimate_from_correspondences
     torch.set_num_threads(4);torch.manual_seed(p['seed']);torch.backends.cudnn.benchmark=False;torch.backends.cudnn.deterministic=True;torch.backends.cuda.matmul.allow_tf32=False
-    path=p['checkpoint'] if a.stage=='initial' else str(Path(p['run'])/(a.group+'_last.pt'))
+    path=p['checkpoint'] if a.stage!='trained' else str(Path(p['run'])/(a.group+'_last.pt'))
     saved=torch.load(path,map_location='cpu',weights_only=False);cfg=saved['config'];model=build_fine_model(cfg,saved['model'],a.group)
     assert not any(x.training or x._forward_hooks or x._forward_pre_hooks for x in model.modules())
     if a.stage=='trained':assert saved['epoch']==4 and saved['updates']==7912

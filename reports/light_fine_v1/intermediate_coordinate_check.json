@@ -1,0 +1,9 @@
+{
+  "checkpoint_epoch": 1,
+  "train_pairs": 32,
+  "predictions": 4334,
+  "outside_actual_support": 0,
+  "examples": [],
+  "no_GT_access": true,
+  "no_parameters_changed": true
+}
