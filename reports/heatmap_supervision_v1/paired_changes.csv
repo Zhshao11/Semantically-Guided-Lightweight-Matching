@@ -1,0 +1,7 @@
+control,experiment,threshold_px,failure_to_success,success_to_failure,both_failure,both_success,delta_SR
+coordinate,coordinate_distribution,3,29,25,621,277,0.004201680672268907
+coordinate,coordinate_distribution,5,23,36,430,463,-0.01365546218487395
+T05,coordinate,3,37,45,605,265,-0.008403361344537815
+T05,coordinate,5,49,42,411,450,0.007352941176470588
+T05,coordinate_distribution,3,39,43,603,267,-0.004201680672268907
+T05,coordinate_distribution,5,43,49,417,443,-0.0063025210084033615

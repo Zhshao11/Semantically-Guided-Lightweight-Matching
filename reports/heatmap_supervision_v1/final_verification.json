@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "all952_three_branch_fits_and_probes_replayed": true,
+  "same45974_support_hits": true,
+  "all_original_candidate_IDs_sources_scores_masks_retained": true,
+  "no_added_inference_parameters": true,
+  "both_last_checkpoints_only_original_local_parameters_changed": true,
+  "all4_training_streams_independently_recomputed": true,
+  "actual_parameter_changes": {
+    "coordinate": {
+      "local.log_temperature": {
+        "delta_L2": 0.029618024826049805,
+        "initial_L2": 2.8485069274902344,
+        "final_L2": 2.878124952316284
+      },
+      "local.project.weight": {
+        "delta_L2": 0.6981417536735535,
+        "initial_L2": 5.29571008682251,
+        "final_L2": 5.307240962982178
+      }
+    },
+    "coordinate_distribution": {
+      "local.log_temperature": {
+        "delta_L2": 0.005750179290771484,
+        "initial_L2": 2.8485069274902344,
+        "final_L2": 2.842756748199463
+      },
+      "local.project.weight": {
+        "delta_L2": 0.7739247679710388,
+        "initial_L2": 5.29571008682251,
+        "final_L2": 5.316558361053467
+      }
+    }
+  },
+  "train_source_and_protocol_SHA_verified": true,
+  "no_test": true,
+  "source_sha256": "7bfc1f738bab1afa5580e71a0fdab0d897c8294f7309645b816e5ea385d2fa68"
+}

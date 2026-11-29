@@ -88,7 +88,7 @@ def main():
     summaries=[];distributions={}
     for group in locals:
         evs=[r['branches'][group]['evaluation'] for r in records];errs=[e['rmse_px'] for e in evs if e['solved']]
-        hit=pooled[group];distributions[group]={name:dict(mean=float(np.mean(v)),quantiles={str(q):float(np.percentile(v,q)) for q in [0,10,25,50,75,90,95,99,100]}) for name,v in hit.items()}
+        hit=pooled[group];distributions[group]={name:dict(mean=float(np.mean(v)),quantiles={str(q):float(np.percentile(np.asarray(v,dtype=float),q)) for q in [0,10,25,50,75,90,95,99,100]}) for name,v in hit.items()}
         summaries.append(dict(group=group,**summarize_evaluations(evs),probe_RMSE_P90_px=float(np.percentile(errs,90)) if errs else None,
                               failures5=sum(not e['success']['5'] for e in evs),inside_mean_error_px=float(np.mean(hit['error'])),inside_median_error_px=float(np.median(hit['error'])),
                               inside_P90_error_px=float(np.percentile(hit['error'],90)),inside_truth3x3_mass=float(np.mean(hit['truth_mass'])),

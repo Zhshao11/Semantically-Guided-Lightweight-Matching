@@ -1,0 +1,8 @@
+{
+  "promising_on_all_three_prespecified_dimensions": false,
+  "SR5_improved": false,
+  "localization_improved": false,
+  "truth_mass_improved": false,
+  "message": "\u5f53\u524d\u56fa\u5b9a\u76d1\u7763\u5bf9\u7167\u672a\u540c\u65f6\u6539\u5584\u6700\u7ec8SR\u3001\u7a97\u53e3\u5185\u5b9a\u4f4d\u4e0e\u771f\u503c\u9644\u8fd1\u8d28\u91cf\uff0c\u6682\u4e0d\u5c06\u70ed\u56feKL\u7eb3\u5165\u4e3b\u65b9\u6cd5\uff0c\u4e5f\u4e0d\u8ffd\u52a0\u9a8c\u8bc1\u96c6\u53c2\u6570\u626b\u63cf\uff1b\u4fdd\u7559\u539fA\u8bfb\u51fa\u4e0eT05\u57fa\u7ebf\u3002",
+  "no_new_training_or_test_launched_by_report": true
+}

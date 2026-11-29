@@ -1,0 +1,14 @@
+{
+  "git_revision": "ae23fc6c07f33392dbd0a285685662ccb99bdaac",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5090",
+  "physical_visible_devices": "6",
+  "protocol_sha256": "385f808a04f6d82fdff07774c25130e4c351cd7c039b433c1e1792a2be175da6",
+  "train_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+  "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+  "source_sha256": {
+    "sglm/heatmap_supervision.py": "42815a204962b0fa39b828ba1c4f536819db1a983ba75bb8cb8ab9a222e4dd12",
+    "scripts/train_heatmap_supervision.py": "f93506d6cbbcec392238bf5a43c3db8c38ced3c90d18f590f873fbbada27f655"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "epochs": 4,
+  "updates_per_group": 7912,
+  "train_pairs": 7912,
+  "parameters_per_group": 37219,
+  "trainable_parameters_per_group": 513,
+  "fixed_last_epoch_not_best": true,
+  "all_frozen_states_and_BN_unchanged": true,
+  "frozen_sha256": {
+    "coordinate": "c656c5aabdf9481e56e4bb5a730f65127286e2d11ac2c90a943ebb56a4f18162",
+    "coordinate_distribution": "c656c5aabdf9481e56e4bb5a730f65127286e2d11ac2c90a943ebb56a4f18162"
+  },
+  "identical_shared_candidates_masks_stream_and_data": true,
+  "formal_reset_to_T05_after_learning_check": true,
+  "wall_seconds": 848.6780444349861,
+  "git_revision": "ae23fc6c07f33392dbd0a285685662ccb99bdaac",
+  "source_sha256": {
+    "sglm/heatmap_supervision.py": "42815a204962b0fa39b828ba1c4f536819db1a983ba75bb8cb8ab9a222e4dd12",
+    "scripts/train_heatmap_supervision.py": "f93506d6cbbcec392238bf5a43c3db8c38ced3c90d18f590f873fbbada27f655",
+    "configs/heatmap_supervision_v1.json": "385f808a04f6d82fdff07774c25130e4c351cd7c039b433c1e1792a2be175da6"
+  },
+  "no_validation_selection": true,
+  "no_test": true
+}

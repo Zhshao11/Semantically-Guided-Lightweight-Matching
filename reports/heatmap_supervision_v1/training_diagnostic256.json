@@ -1,0 +1,29 @@
+{
+  "T05": {
+    "coordinate_loss": 1.7198870107531548,
+    "KL": 0.9897743687033653,
+    "inside_count": 16326,
+    "mean_error_px": 3.3436420123600192,
+    "truth3x3_mass": 0.2825851268289604,
+    "peak_error_px": 4.924989847638627,
+    "normalized_entropy": 0.9160406233252928
+  },
+  "coordinate": {
+    "coordinate_loss": 1.7122360076755285,
+    "KL": 0.9842377984896302,
+    "inside_count": 16326,
+    "mean_error_px": 3.3369306691440896,
+    "truth3x3_mass": 0.28335018060771944,
+    "peak_error_px": 4.901095633908082,
+    "normalized_entropy": 0.9158081255691624
+  },
+  "coordinate_distribution": {
+    "coordinate_loss": 1.7151625696569681,
+    "KL": 0.9759882744401693,
+    "inside_count": 16326,
+    "mean_error_px": 3.3418015182478293,
+    "truth3x3_mass": 0.27567462889178923,
+    "peak_error_px": 4.902950882225312,
+    "normalized_entropy": 0.9270184313887316
+  }
+}
