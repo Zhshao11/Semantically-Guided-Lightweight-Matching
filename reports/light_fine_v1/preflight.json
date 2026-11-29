@@ -1,0 +1,265 @@
+{
+  "passed": true,
+  "resource_gate_passed": true,
+  "initial_timing": {
+    "original": {
+      "median_ms": 9.23915154999122,
+      "peak_allocated_MiB": 41.11474609375,
+      "parameters": 37219,
+      "local_parameters": 513
+    },
+    "adapter_A": {
+      "median_ms": 10.03166800364852,
+      "peak_allocated_MiB": 43.732421875,
+      "parameters": 38307,
+      "local_parameters": 1601
+    },
+    "complete": {
+      "median_ms": 11.374631547369063,
+      "peak_allocated_MiB": 49.85009765625,
+      "parameters": 48749,
+      "local_parameters": 12043
+    }
+  },
+  "actual24pairs": [
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "candidates": 161,
+      "fit_candidates": 161,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "candidates": 176,
+      "fit_candidates": 176,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "candidates": 147,
+      "fit_candidates": 147,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "candidates": 78,
+      "fit_candidates": 78,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "candidates": 134,
+      "fit_candidates": 134,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "candidates": 107,
+      "fit_candidates": 107,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "candidates": 81,
+      "fit_candidates": 81,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "candidates": 104,
+      "fit_candidates": 104,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "candidates": 160,
+      "fit_candidates": 160,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "candidates": 147,
+      "fit_candidates": 147,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "candidates": 122,
+      "fit_candidates": 122,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "candidates": 134,
+      "fit_candidates": 134,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "candidates": 132,
+      "fit_candidates": 132,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "candidates": 108,
+      "fit_candidates": 108,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "candidates": 132,
+      "fit_candidates": 132,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "candidates": 153,
+      "fit_candidates": 153,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "candidates": 151,
+      "fit_candidates": 151,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "candidates": 89,
+      "fit_candidates": 89,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "candidates": 143,
+      "fit_candidates": 143,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "candidates": 114,
+      "fit_candidates": 114,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "candidates": 101,
+      "fit_candidates": 101,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "candidates": 74,
+      "fit_candidates": 74,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "candidates": 106,
+      "fit_candidates": 106,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "candidates": 114,
+      "fit_candidates": 114,
+      "source_IDs_scores_and_masks_unchanged": true,
+      "complete_in_original_support": true
+    }
+  ],
+  "gradients_after4_trainonly_steps": {
+    "original": {
+      "log_temperature": 0.014319847337901592,
+      "project.weight": 0.17580558359622955
+    },
+    "adapter_A": {
+      "log_temperature": 0.016075672581791878,
+      "project.weight": 0.17509646713733673,
+      "optical_adapter.first.weight": 0.0017984218429774046,
+      "optical_adapter.first.bias": 0.0004825078940484673,
+      "optical_adapter.last.weight": 0.16170911490917206,
+      "optical_adapter.last.bias": 0.12043968588113785,
+      "sar_adapter.first.weight": 0.0014575772220268846,
+      "sar_adapter.first.bias": 0.00028272310737520456,
+      "sar_adapter.last.weight": 0.11560417711734772,
+      "sar_adapter.last.bias": 0.07818925380706787
+    },
+    "complete": {
+      "log_temperature": 0.2406003177165985,
+      "project.weight": 0.3319452702999115,
+      "optical_adapter.first.weight": 0.002181393327191472,
+      "optical_adapter.first.bias": 0.0004997813957743347,
+      "optical_adapter.last.weight": 0.21929499506950378,
+      "optical_adapter.last.bias": 0.12227474898099899,
+      "sar_adapter.first.weight": 0.0017157983966171741,
+      "sar_adapter.first.bias": 0.0003901263407897204,
+      "sar_adapter.last.weight": 0.2110733687877655,
+      "sar_adapter.last.bias": 0.09054847061634064,
+      "context.0.weight": 0.008383392356336117,
+      "context.0.bias": 0.0007393412524834275,
+      "context.2.weight": 0.22960010170936584,
+      "context.2.bias": 0.0831599161028862,
+      "cost.0.weight": 0.00012434805103112012,
+      "cost.0.bias": 7.617376832058653e-05,
+      "cost.2.weight": 0.008779006078839302,
+      "cost.2.bias": 1.5497207641601562e-05,
+      "residual.weight": 0.003883001394569874,
+      "residual.bias": 0.010814349167048931
+    }
+  },
+  "original_and_adapter_A_initial_bitwise": true,
+  "source_coords_candidates_windows_filters_unchanged": true,
+  "residual_bound_and_actual_support_verified": true,
+  "hard_forward_train_inference_same": true,
+  "formal_training_will_reset_to_T05": true,
+  "no_test": true,
+  "protocol_sha256": "6d8c4dd9dc60bc6462d3b4be417b64956276fff4d7de040d73fecf44e787316f"
+}
