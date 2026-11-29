@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "before": {
+    "coordinate_loss": 1.6845375299453735,
+    "KL": 0.9669178202748299,
+    "inside_count": 2127,
+    "mean_error_px": 3.3533540159870214,
+    "truth3x3_mass": 0.2823462487388005,
+    "peak_error_px": 4.856160334706811,
+    "normalized_entropy": 0.9174538941017943
+  },
+  "after": {
+    "coordinate": {
+      "coordinate_loss": 1.6565862149000168,
+      "KL": 0.967223584651947,
+      "inside_count": 2127,
+      "mean_error_px": 3.321326196165672,
+      "truth3x3_mass": 0.294930196895698,
+      "peak_error_px": 4.801573458780522,
+      "normalized_entropy": 0.901517114338877
+    },
+    "coordinate_distribution": {
+      "coordinate_loss": 1.6609571278095245,
+      "KL": 0.9541331306099892,
+      "inside_count": 2127,
+      "mean_error_px": 3.325395758969155,
+      "truth3x3_mass": 0.285341089075588,
+      "peak_error_px": 4.830738388656953,
+      "normalized_entropy": 0.91625528510434
+    }
+  },
+  "gradients": [
+    {
+      "step": 1,
+      "group": "coordinate",
+      "coordinate_loss": 1.3393443822860718,
+      "KL": 0.8672584891319275,
+      "total": 0.26786887645721436,
+      "gradient_norm": 0.034101299941539764,
+      "temperature": 0.05791916325688362,
+      "weighted_coordinate_gradient_norm": 0.034101299941539764,
+      "weighted_distribution_gradient_norm": 0.020356032997369766
+    },
+    {
+      "step": 1,
+      "group": "coordinate_distribution",
+      "coordinate_loss": 1.3393443822860718,
+      "KL": 0.8672584891319275,
+      "total": 0.4413205683231354,
+      "gradient_norm": 0.052041295915842056,
+      "temperature": 0.05791916325688362,
+      "weighted_coordinate_gradient_norm": 0.034101299941539764,
+      "weighted_distribution_gradient_norm": 0.020356032997369766
+    },
+    {
+      "step": 100,
+      "group": "coordinate",
+      "coordinate_loss": 1.5568723678588867,
+      "KL": 0.9541002511978149,
+      "total": 0.3113744854927063,
+      "gradient_norm": 0.028121476992964745,
+      "temperature": 0.057431723922491074,
+      "weighted_coordinate_gradient_norm": 0.028121476992964745,
+      "weighted_distribution_gradient_norm": 0.02781585417687893
+    },
+    {
+      "step": 100,
+      "group": "coordinate_distribution",
+      "coordinate_loss": 1.5594321489334106,
+      "KL": 0.9489593505859375,
+      "total": 0.5016782879829407,
+      "gradient_norm": 0.04046246036887169,
+      "temperature": 0.058202650398015976,
+      "weighted_coordinate_gradient_norm": 0.029262173920869827,
+      "weighted_distribution_gradient_norm": 0.019535794854164124
+    },
+    {
+      "step": 400,
+      "group": "coordinate",
+      "coordinate_loss": 1.629227876663208,
+      "KL": 0.956160306930542,
+      "total": 0.3258455693721771,
+      "gradient_norm": 0.04355741664767265,
+      "temperature": 0.056843966245651245,
+      "weighted_coordinate_gradient_norm": 0.043557412922382355,
+      "weighted_distribution_gradient_norm": 0.04374977573752403
+    },
+    {
+      "step": 400,
+      "group": "coordinate_distribution",
+      "coordinate_loss": 1.6271142959594727,
+      "KL": 0.9421694278717041,
+      "total": 0.5138567686080933,
+      "gradient_norm": 0.06431075185537338,
+      "temperature": 0.058460406959056854,
+      "weighted_coordinate_gradient_norm": 0.04092618450522423,
+      "weighted_distribution_gradient_norm": 0.026528695598244667
+    }
+  ],
+  "diagnostic256_before": {
+    "coordinate_loss": 1.7198870107531548,
+    "KL": 0.9897743687033653,
+    "inside_count": 16326,
+    "mean_error_px": 3.3436420123600192,
+    "truth3x3_mass": 0.2825851268289604,
+    "peak_error_px": 4.924989847638627,
+    "normalized_entropy": 0.9160406233252928
+  },
+  "diagnostic32_pairs": 32,
+  "steps": 400,
+  "frozen_states_unchanged": true,
+  "direct_original_readout_bitwise_verified_on256": true,
+  "parameters_per_group": 37219,
+  "trainable_per_group": 513,
+  "fixed_sigma_px": 2.0,
+  "fixed_lambda": 1.0,
+  "no_validation_or_test": true,
+  "no_hyperparameter_retry": true,
+  "protocol_sha256": "385f808a04f6d82fdff07774c25130e4c351cd7c039b433c1e1792a2be175da6"
+}

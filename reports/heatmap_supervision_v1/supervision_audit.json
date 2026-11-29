@@ -1,0 +1,40 @@
+{
+  "original_loss": "pixel-unit per-image SmoothL1, no direct heatmap loss",
+  "original_fine_weight": 0.2,
+  "original_bootstrap_steps": 400,
+  "original_no_confidence_or_difficulty_weights": true,
+  "original_coordinate_system": "xy input-pixel centers, source optical to augmented SAR via A_forward, fine stride2",
+  "current_trainable": {
+    "coordinate": {
+      "local.log_temperature": 1,
+      "local.project.weight": 512
+    },
+    "coordinate_distribution": {
+      "local.log_temperature": 1,
+      "local.project.weight": 512
+    }
+  },
+  "counts": {
+    "candidates": 36834,
+    "coordinate": 16366,
+    "distribution": 16326,
+    "coordinate_outside_support": 40,
+    "invalid_or_unreachable": 20508
+  },
+  "original_window_vs_actual_support_difference_reported": true,
+  "sample_plan_sha256": "80d7593d7a40a4be0df3187bc021813079a4ce3abfcd2dbfb088e66e32bb37ef",
+  "no_validation_or_test": true,
+  "distribution_target": {
+    "distribution": "normalized exp(-squared distance/(2*sigma_px^2)) on original valid sampling positions; continuous nominal truth, never snapped or clamped; no GT confidence weighting",
+    "sigma_px": 2.0,
+    "sigma_reason": "one fine sampling interval; conservative soft target acknowledging unknown original registration residual, NOT a measured residual standard deviation; fixed before validation, no scan",
+    "heatmap_support": "source valid, target truth valid and inside convex hull of original valid sampling positions, tolerance 1e-6 px; reuse audited window_oracle support_hits",
+    "coordinate_support": "preserve previous original-refiner training fixed_supervision: valid source and target truth, <=6px box and local valid; separately report any outside actual hull, do not silently change coordinate control",
+    "loss": "0.2 * (original per-image SmoothL1 in input pixels + lambda * per-image KL(target_distribution || predicted_heatmap))",
+    "lambda": 1.0,
+    "coordinate_group_lambda": 0.0,
+    "averaging": "mean over supervised matches and xy for SmoothL1, mean over supervised matches for KL, then divide by batch size; empty-image loss zero, same original coordinate convention",
+    "outside_window": "never recover candidates, move window, assign edge label, or supervise distribution for unreachable/invalid truth"
+  },
+  "label_source": "nominal affine supervision, inherits unknown original registration residual"
+}
