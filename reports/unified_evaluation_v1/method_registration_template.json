@@ -1,0 +1,22 @@
+{
+  "protocol_id": "SGLM-REG-AFFINE-v1.0",
+  "method": "REQUIRED",
+  "method_version": "REQUIRED",
+  "code_commit": "REQUIRED",
+  "checkpoint_sha256": "REQUIRED_OR_NOT_APPLICABLE",
+  "checkpoint_selection_rule": "REQUIRED_BEFORE_EVALUATION",
+  "training_domain": "REQUIRED",
+  "OS_split_overlap": "verified_none / known / unknown",
+  "native_input_hw": null,
+  "native_normalization": null,
+  "precision": null,
+  "native_match_thresholds": {},
+  "native_budget": {},
+  "coordinate_chain_and_tests": null,
+  "affine_adapter_code_sha256": null,
+  "probe_manifest_sha256": null,
+  "timing_protocol_id": "SGLM-E2E-CPU-v1.0",
+  "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+  "primary_results_status": "not_evaluated",
+  "native_supplementary_protocol": null
+}

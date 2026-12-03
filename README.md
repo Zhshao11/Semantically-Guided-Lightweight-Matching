@@ -1,5 +1,8 @@
 # Semantically Guided Lightweight Matching
 
+**后续统一评价默认协议（2026-12-03）：** [光学–SAR配准统一评价协议v1.0](docs/UNIFIED_REGISTRATION_EVALUATION_PROTOCOL_v1_zh.md)，配置见[冻结JSON](configs/unified_registration_evaluation_v1.json)。主表采用952对固定验证、独立探针SR@5/3、公共完整仿射RANSAC与全样本失败分母；RMSE不截断且注明有效解范围。正式测速使用同24对、独占5090、CPU输入到RANSAC完整边界及固定线程。历史报告保持原口径；旧时延须按本版重测，GT筛点的FHReg脚本SR仅作补充匹配诊断。执行 `python scripts/verify_unified_evaluation_protocol.py --check-geometry` 校验。
+
+
 面向光学–SAR 影像配准的轻量稀疏匹配网络，按当前 **v0.1 设计材料**建立的首版 PyTorch 实现。
 
 **当前状态：已完成MINIMA-RoMa、XoFTR官方预训练权重的零样本参照，不微调、不重训。** 同952对，SR@5为T05 54.62%、MINIMA-RoMa 17.33%、XoFTR 1.37%；统一CPU原图到仿射边界的5090单卡中位延迟分别10.14/405.00/36.74ms，独立进程峰值allocated显存53.90/7183.18/1237.58MiB。原生内部尺寸、精度、训练域不同，不能宣称同域公平架构对比或泛化SOTA。122项测试通过。见[外部对比表](reports/external_references_v1/外部对比表.md)、[开发预算v1](reports/external_references_v1/开发预算_v1.md)、[复现说明](docs/EXTERNAL_REFERENCES_REPRODUCTION_zh.md)。此前[稀疏精化](reports/sparse_refinement_v1/report.md)与[T10审计](reports/t10_common_support_v1/审计报告.md)保留。

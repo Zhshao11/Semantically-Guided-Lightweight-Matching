@@ -1,0 +1,26 @@
+{
+  "protocol_id": "SGLM-REG-AFFINE-v1.0",
+  "source_revision_before_protocol_commit": "b6ba2bd9231f90b44849dfb60e8ff7089fc98b51",
+  "release_files": {
+    "configs/unified_registration_evaluation_v1.json": "bcd09525e1ade65969db0a0a22264fe72f6ece0266911126cb4fb081c88dd926",
+    "docs/UNIFIED_REGISTRATION_EVALUATION_PROTOCOL_v1_zh.md": "18840c650808170cd9d85866705e4c7ca356240c6d590072f67b8e94a8f30c43",
+    "scripts/verify_unified_evaluation_protocol.py": "c03acb603e7277a979db1c3a44251e9e986c3b75345fcc30d836fee4dee670de",
+    "reports/unified_evaluation_v1/method_registration_template.json": "18af048e1f6940836140f045904e5ee6cbe021516feb23e19672ed6a250c3cfb"
+  },
+  "inputs_and_evaluator_sha256": {
+    "reports/metadata_finalize_v1/train_256_dedup_v1.jsonl": "78cbb529047ec495b01d2caad3ab6ed699445478b1c1d9b1dd20c6e0a9d72c45",
+    "reports/t05_frozen_v1/validation_plan.json": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+    "reports/t05_frozen_v1/subsets.json": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+    "reports/test_manifest.json": "0b3c90aa3138ddb562460e1c644597d7395dfa8676243d592b884a13927467e4",
+    "reports/t09_audit_v1/validation_parent_groups.csv": "8c8e5c35b63fe4a533fe9f6eb6622542953cb6262729931d9ce33ce3fef6eab6",
+    "reports/t09_audit_v1/validation_parent_groups.json": "a87bd28b0584e5a0187664eb48f8ded6f50ffd6285643f62473721665acfb1a1",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "sglm/sar_reference_geometry.py": "6e2ef5ec9bf84fe39896d0a4defccd2aac5c243ba041bafcbec4ece8d70e59fe",
+    "reports/t05_frozen_v1/candidate_config.json": "c531159cbdf29ddeac3e19e9427184249c24107cba44b91d034a5dd5ee32447e"
+  },
+  "training": false,
+  "model_inference": false,
+  "test_images_read": false,
+  "historical_timing_requires_remeasurement": true
+}
