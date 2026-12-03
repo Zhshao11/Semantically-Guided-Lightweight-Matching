@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "official_entries_independently_recounted": 26731,
+  "all_official_size_crc_equal_existing_local_inventory": true,
+  "sample_sha256_verified": 5,
+  "source_records": 10,
+  "literature_methods": 7,
+  "original_protocol_hash_unchanged": "bcd09525e1ade65969db0a0a22264fe72f6ece0266911126cb4fb081c88dd926",
+  "no_test_scoring": true,
+  "no_training": true,
+  "raw_satellite_scene_disjointness": "unresolved"
+}

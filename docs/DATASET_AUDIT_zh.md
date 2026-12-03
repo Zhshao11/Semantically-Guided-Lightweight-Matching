@@ -1,5 +1,7 @@
 # OSdataset 初步核对记录
 
+**2026-12-04补充：** [官方分发与7篇论文划分复核](../reports/os_split_reaudit_v1/OSdataset官方划分与论文协议核查.md)已直接读取作者原始OSdataset.zip中央目录，全部26731文件路径/大小/CRC与既有本地审计一致，并抽查5文件SHA256。因此原256的8044/952/1696与512的2011/238/424可以确认为作者当前公开包的内置划分；scene隔离仍无证明。本文后文保留首轮历史，原“未在线核验”的说明不代表本轮未核查。2.0网页6343与本地6476记录/6443唯一内容的差异另见新报告。
+
 更新：本文件保留首版核对历史；最新完整审计、重复项和父图证据请看 `reports/data_geometry_v1/数据审计报告.md` 与 `docs/DATA_GEOMETRY_STAGE_zh.md`。
 
 核对日期：2026-11-25。依据服务器文件实际盘点、图像解码完整性检查、SHA-256 清单、数据集内置 ReadMe.docx、Scene-level Subset/code/Evaluation.py，以及用户提供的 TAR 论文第 6、7、11 页。未使用 SourceMux。

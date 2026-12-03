@@ -1,0 +1,37 @@
+[
+  {
+    "path": "OSdataset/256/train/opt1.png",
+    "sha256": "249a61f070edbc54ef5171c6ed544d15346076a27a312e3c417f10ae8cd50651",
+    "local_sha256_matches": true,
+    "bytes_read": 106317,
+    "source": "selective byte-range decompression, no test images read"
+  },
+  {
+    "path": "OSdataset/256/train/sar1.png",
+    "sha256": "d3e65208a9663653a735c9ca2e6a80e6e36a344c5ec4895ca21262c9a8f2b97a",
+    "local_sha256_matches": true,
+    "bytes_read": 116698,
+    "source": "selective byte-range decompression, no test images read"
+  },
+  {
+    "path": "OSdataset/256/val/opt1.png",
+    "sha256": "8900b9af2df9c28c3ead6ac9d4dee53dca95a632341175d0b6dc1071024a76d4",
+    "local_sha256_matches": true,
+    "bytes_read": 108118,
+    "source": "selective byte-range decompression, no test images read"
+  },
+  {
+    "path": "OSdataset/256/val/sar1.png",
+    "sha256": "8a539bc1f542729951faec384b8fa595de82c7a757db83c661196c0cd418e58d",
+    "local_sha256_matches": true,
+    "bytes_read": 116303,
+    "source": "selective byte-range decompression, no test images read"
+  },
+  {
+    "path": "OSdataset/ReadMe.docx",
+    "sha256": "9be005d2a6aba6869823803461016b6c0e6c61f619a72b41085751bd7dd2b0d5",
+    "local_sha256_matches": true,
+    "bytes_read": 77112,
+    "source": "selective byte-range decompression, no test images read"
+  }
+]

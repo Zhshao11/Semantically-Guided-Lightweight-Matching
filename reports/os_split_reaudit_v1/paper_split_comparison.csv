@@ -1,0 +1,9 @@
+method,version,train,val,test_original,test_augmented_instances,native_resolution,OS_role,source,identity_equivalence
+RBE-Flow,arxiv2606.30492v1,1172,153,288,not_verified,training_resize64; test_frame_not_verified,domain_training,S4,not_verified
+RegNetMamba-2,arxiv2606.03341v1,2011,not_stated,424,not_verified,512,domain_finetuning,S5,counts_match_only
+TAR,arxiv2605.12064v1,6297,not_stated,1000,not_verified,256,domain_training,S6,subset_IDs_not_published
+FHReg-GUSO,ISPRS2026,0,OS_not_used_for_model_selection,662,1324,512_origin_238val_plus424test_counts,external_zero_shot,S7,counts_and_split_description_match;IDs_not_verified
+SOMA,arxiv2511.13168v1,0,OS_external_only,not_stated,not_stated,SOPatch_source;512_runtime_not_ID_proof,external_generalization,S8,not_verified
+GDROS,arxiv2511.00598v1,2011,238,424,three_geometric_draws_on_same_original_content,512_to400_center_crop,domain_training,S9,split_counts_match;IDs_not_verified
+OSDM-MReg,arxiv2504.06027v3,8044,952,1696,not_verified,256_origin_to128_DHN_style,domain_training,S10,split_counts_match;IDs_not_verified
+This_project,SGLM-REG-AFFINE-v1.0,7912,952,1696,test_not_executed_in_this_task,256,domain_training,local_frozen_manifests,original_official_archive_inventory_26731_files_matches;train_dedup_explicit

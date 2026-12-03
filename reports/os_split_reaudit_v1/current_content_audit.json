@@ -1,0 +1,49 @@
+{
+  "builtin_splits": {
+    "256/train": {
+      "pairs": 8044,
+      "joint_unique": 7912,
+      "redundant": 132
+    },
+    "256/val": {
+      "pairs": 952,
+      "joint_unique": 952,
+      "redundant": 0
+    },
+    "256/test": {
+      "pairs": 1696,
+      "joint_unique": 1696,
+      "redundant": 0
+    },
+    "512/train": {
+      "pairs": 2011,
+      "joint_unique": 1978,
+      "redundant": 33
+    },
+    "512/val": {
+      "pairs": 238,
+      "joint_unique": 238,
+      "redundant": 0
+    },
+    "512/test": {
+      "pairs": 424,
+      "joint_unique": 424,
+      "redundant": 0
+    }
+  },
+  "cross_split_parent_links": [],
+  "all_512_records_including_extension": 6476,
+  "all_512_joint_unique_including_extension": 6443,
+  "original_scene_disjointness": "unresolved",
+  "cross_split_exact_modality_duplicates": {
+    "256/optical": 0,
+    "256/sar": 0,
+    "512/optical": 0,
+    "512/sar": 0
+  },
+  "limitations": [
+    "Metadata/content-hash audit; no new near-duplicate image search",
+    "No original scene ID mapping",
+    "No model inference or test scoring"
+  ]
+}

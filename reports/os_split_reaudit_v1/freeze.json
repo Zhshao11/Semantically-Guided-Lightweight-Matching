@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "report_scope": "Official archive and literature split metadata audit only",
+  "inputs_sha256": {
+    "reports/data_geometry_v1/dataset_manifest.jsonl": "ab3a20528d916de501c5826191b87910c2501fe75d679bc72f224fff43f9046c",
+    "reports/data_geometry_v1/file_inventory.jsonl": "cff9b1386794eff4653295147b1edcd16119aaa17aeb623826d8524957ff17dd",
+    "reports/metadata_finalize_v1/train_256_dedup_v1.jsonl": "78cbb529047ec495b01d2caad3ab6ed699445478b1c1d9b1dd20c6e0a9d72c45",
+    "reports/t05_frozen_v1/validation_plan.json": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+    "configs/unified_registration_evaluation_v1.json": "bcd09525e1ade65969db0a0a22264fe72f6ece0266911126cb4fb081c88dd926"
+  },
+  "report_files_sha256": {
+    "reports/os_split_reaudit_v1/official_sample_sha256_verification.json": "f901b3c28087c227780bcad58685e033e35df5399fe412afd30e4b58e0350afc",
+    "reports/os_split_reaudit_v1/official_archive_live_recheck.json": "7351d74ed99597ce48f0d5b4baba360c8a6efeac9adab7dd13183f0146f408c5",
+    "reports/os_split_reaudit_v1/verified_paper_dates.json": "1a70bcad71802f68d0252bc8669589f53a09446fe17dee57822b92d2f8dab96d",
+    "reports/os_split_reaudit_v1/source_evidence.json": "36f529f3b25b6a29d697d438fd099d8fcffd6ec4de6adfde2ffb31d903d16c54",
+    "reports/os_split_reaudit_v1/current_content_audit.json": "2b61b0d1c1defffad5b311bcc83c96a5701881b51ef95d05f1a6987ab7a1d8ac",
+    "reports/os_split_reaudit_v1/sciencedb_structured_metadata.json": "44b660a77c8d370b7afbf8846da4e3695e8deff93c77d4c400b8441d9ad5589c",
+    "reports/os_split_reaudit_v1/paper_split_comparison.csv": "fda72e277c9c69b09239abf7437b9f320431a6d8a06708cc04d1848140ea9ab7",
+    "reports/os_split_reaudit_v1/OSdataset官方划分与论文协议核查.md": "93ccb4e4f54c4c2454e884cfb45af82d55871e9812eef0242580d37afa21be1d",
+    "reports/os_split_reaudit_v1/official_zip_inventory.jsonl": "95adfc7fb36dd8a2ac22d23c17a2c5bfef0fcea20c8702685ea4802fae0aef39",
+    "reports/os_split_reaudit_v1/final_verification.json": "744b5e26c6607329e0639116386d4c88d4068c4a0cc18ea91223ab52e4efb373"
+  },
+  "script_sha256": "095609141159a81c0fa88cfc2a9a25939a00acc4bc05a800881767b4edecd753",
+  "training": false,
+  "model_inference": false,
+  "test_scoring": false,
+  "official_test_image_contents_read": false,
+  "changed_protocol": false,
+  "satellite_scene_independence_verified": false
+}

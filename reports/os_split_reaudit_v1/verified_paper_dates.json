@@ -1,0 +1,38 @@
+[
+  {
+    "title": "RBE-Flow: Recurrent Bayesian Estimation on Feature Manifolds for Cross-Modal Registration",
+    "id": "http://arxiv.org/abs/2606.30492v1",
+    "published": "2026-06-29T15:58:25Z",
+    "updated": "2026-06-29T15:58:25Z"
+  },
+  {
+    "title": "Cross-Modality Feature Fusion Based on Structured State Space Duality for Multimodal Image Registration Network",
+    "id": "http://arxiv.org/abs/2606.03341v1",
+    "published": "2026-06-02T08:50:15Z",
+    "updated": "2026-06-02T08:50:15Z"
+  },
+  {
+    "title": "TAR: Text Semantic Assisted Cross-modal Image Registration Framework for Optical and SAR Images",
+    "id": "http://arxiv.org/abs/2605.12064v1",
+    "published": "2026-05-12T12:50:36Z",
+    "updated": "2026-05-12T12:50:36Z"
+  },
+  {
+    "title": "SOMA: Feature Gradient Enhanced Affine-Flow Matching for SAR-Optical Registration",
+    "id": "http://arxiv.org/abs/2511.13168v1",
+    "published": "2025-11-17T09:14:56Z",
+    "updated": "2025-11-17T09:14:56Z"
+  },
+  {
+    "title": "GDROS: A Geometry-Guided Dense Registration Framework for Optical-SAR Images under Large Geometric Transformations",
+    "id": "http://arxiv.org/abs/2511.00598v1",
+    "published": "2025-11-01T15:40:34Z",
+    "updated": "2025-11-01T15:40:34Z"
+  },
+  {
+    "title": "OSDM-MReg: Multimodal Image Registration based One Step Diffusion Model",
+    "id": "http://arxiv.org/abs/2504.06027v3",
+    "published": "2025-04-08T13:32:56Z",
+    "updated": "2026-03-01T11:32:31Z"
+  }
+]

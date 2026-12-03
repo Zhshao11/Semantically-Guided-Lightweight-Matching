@@ -1,0 +1,120 @@
+[
+  {
+    "id": "S1",
+    "title": "Original OSdataset author repository",
+    "url": "https://github.com/xym2009/OSdataset",
+    "version": "6763787332536785b79122114f122da3e0ef3be8",
+    "cached": "os_author_readme_frozen.txt",
+    "quote": "We can obtain 2673 patch pairs of 512×512 pixels after this step.",
+    "evidence": "Construction: 20 scene pairs, GF-3/Google Earth, 1m; 2673x512 and 10692x256. README does not specify train/val/test counts or scene separation.",
+    "retrieved_file_sha256": "19f11379b29be4e68f3bd0dc13b3a7e925069abfc357438b707e9c5a758fe4fe",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S2",
+    "title": "Author-linked original OSdataset.zip",
+    "url": "https://drive.google.com/file/d/10gySGfj0-pH1N2TeZWYU1H38OskzKC27/view",
+    "cached": "original_zip_central.bin",
+    "evidence": "Original archive central directory proves six pre-existing split folders; all26731file path/size/CRC records match existing local audit. 4 image samples and ReadMe independently SHA matched; no entire archive SHA claim.",
+    "retrieved_file_sha256": "58b7e1498950231594d5a6378d9cdf5d2dbfb26432771b34491f7042657e5658",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S3",
+    "title": "OSDataset2.0 official ScienceDB record",
+    "url": "https://doi.org/10.57760/sciencedb.radars.00061",
+    "cached": "sciencedb_structured_metadata.json",
+    "quote": "The local training dataset provides 6,343 registered image patch pairs of 512×512 pixels",
+    "evidence": "Official description says6343; actual audited archive has6476 512 records/6443 joint unique; unresolved metadata discrepancy. Official recorded archive size9511893394 matches historical local ZIP size, not its full SHA.",
+    "retrieved_file_sha256": "44b660a77c8d370b7afbf8846da4e3695e8deff93c77d4c400b8441d9ad5589c",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S4",
+    "title": "RBE-Flow: Recurrent Bayesian Estimation on Feature Manifolds for Cross-Modal Registration",
+    "url": "https://arxiv.org/abs/2606.30492v1",
+    "version": "v1; submitted2026-06-29",
+    "doi": "10.1007/978-3-032-37242-0_18",
+    "cached": "rbe_pdf.pdf",
+    "location": "section4.1; PDFpages10-11",
+    "quote": "We follow the standard splits of 1172/153/288 (train/val/test) for OSdataset",
+    "evidence": "A paper-specific1613pair subset, despite its standard-splits wording; exact mapping to original2673 not identified; training resize64x64 stated on next page; XoFTR initialization.",
+    "retrieved_file_sha256": "8c49b88fc71b3cafd9305c04cefb8d4e220599a40e455881b7b6aa49771b1dbb",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S5",
+    "title": "Cross-Modality Feature Fusion Based on Structured State Space Duality for Multimodal Image Registration Network",
+    "url": "https://arxiv.org/abs/2606.03341v1",
+    "version": "v1; submitted2026-06-02",
+    "cached": "regnetmamba_pdf.pdf",
+    "location": "sectionIV-A1,IV-B; PDFpages6-7",
+    "quote": "OSDataset has 2011 pairs in training dataset and 424 pairs in test dataset.",
+    "evidence": "512 data; validation count not specified; COCO pretraining plus multimodal finetuning; rotations±40 scale0.8-1.2; MAGSAC homography and fixed-grid RMSE, different from common full affine.",
+    "retrieved_file_sha256": "56c790f73b152902e4449d65dbcc19665e40d8a46ac779289f7c3892393dd67d",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S6",
+    "title": "TAR: Text Semantic Assisted Cross-modal Image Registration Framework for Optical and SAR Images",
+    "url": "https://arxiv.org/abs/2605.12064v1",
+    "version": "v1; submitted2026-05-12; public arXiv version verified, not inferred journal acceptance",
+    "cached": "tar_pdf.pdf",
+    "location": "sectionsIV-A,IV-C; PDFpages6-7",
+    "quote": "In experiments, 6,297 and 1,000 image pairs are used for training and testing, respectively.",
+    "evidence": "256 data; validation/unused3395 and exact ID lists not specified; rotation±35 scale0.7-1.3 translation10%; correspondence RMSE-based CMR not independent probe.",
+    "retrieved_file_sha256": "3deda2aea75aaf5227e4d2b93efe324b0b31cadef36ab2ccf3c19f1f73f1b742",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S7",
+    "title": "Ultra-high-resolution SAR and optical image registration: From global benchmark dataset to frequency-guided registration method",
+    "url": "https://doi.org/10.1016/j.isprsjprs.2026.03.010",
+    "version": "2026 ISPRS JPRS235 pp190-210",
+    "cached_pdf": "/Users/shihao/Downloads/new/Ultra-high-Resolution.pdf",
+    "cached_text": "../pdfs/guso_original/page_13.txt",
+    "location": "section4.4; PDFpage13; table6 PDFpage14",
+    "quote": "From the original validation and test subsets, 662 pairs were integrated",
+    "evidence": "GUSO pretraining no OS training; 662=238+424 512val+test; each2perturbations ->1324 instances. Exact662ID union not individually mapped here.",
+    "retrieved_file_sha256": "00e1bebc8690f6e10230401b10b36d387997325729267b0b9e5f5001226b2f4e",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S8",
+    "title": "SOMA: Feature Gradient Enhanced Affine-Flow Matching for SAR-Optical Registration",
+    "url": "https://arxiv.org/abs/2511.13168v1",
+    "version": "v1; submitted2025-11-17",
+    "cached": "soma_html.txt",
+    "location": "Experiments/Datasets and Generalizability Analysis",
+    "quote": "Here, we use image pairs provided by SOPatch for both datasets",
+    "evidence": "OS only external generalization; SEN1-2/GFGE_SO train. OS count and image ID list not stated. Shared name does not certify original official split equivalence.",
+    "retrieved_file_sha256": "85f7e342ac4f9153332e231f4a5a0ca3f0ef2d7ca8a432088f3d830e518aeef0",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S9",
+    "title": "GDROS: A Geometry-Guided Dense Registration Framework for Optical-SAR Images under Large Geometric Transformations",
+    "url": "https://arxiv.org/abs/2511.00598v1",
+    "version": "v1; submitted2025-11-01",
+    "doi": "10.1109/tgrs.2025.3627132",
+    "official_code": "https://github.com/Zi-Xuan-Sun/GDROS/tree/ee6b6216fe780bc03bfb4759ae094daa0cfddc60",
+    "cached": "gdros_pdf.pdf",
+    "location": "sectionIV-A/B; PDFpages7-9",
+    "quote": "training (2,011 pairs), validation (238 pairs), and testing (424 pairs)",
+    "evidence": "512->400center crop, rotation±20 scale0.8-1.2 translation±30;3test perturbation seeds; baseline pretrained model retraining stated; no proof of all random-from-scratch.",
+    "retrieved_file_sha256": "70d4fa7575ecf738e520bb06a34e8e98af735f40e402e65f66f8cd9642ec1464",
+    "checked_date": "2026-12-04"
+  },
+  {
+    "id": "S10",
+    "title": "OSDM-MReg: Multimodal Image Registration based One Step Diffusion Model",
+    "url": "https://arxiv.org/abs/2504.06027v3",
+    "version": "v3 updated2026-03-01; firstsubmitted2025-04-08",
+    "cached": "osdm_pdf.pdf",
+    "location": "sectionIII-A1; PDFpage4",
+    "quote": "OSdataset consists of 8044, 952, and 1696 pairs of 256×256 aligned SAR and grayscale optical images",
+    "evidence": "256 input data; synthetic128patches ±32 DHNstyle perturbation; cornerACE/MACE and namedAUC, not our probe affine error.",
+    "retrieved_file_sha256": "3ace49cc1e1f654b77182c963c731b66a125e2524e47f400e9c2039b1e3f9a92",
+    "checked_date": "2026-12-04"
+  }
+]

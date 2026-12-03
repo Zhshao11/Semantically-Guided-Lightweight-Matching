@@ -1,0 +1,62 @@
+{
+  "source": "https://github.com/xym2009/OSdataset",
+  "archive": "https://drive.google.com/file/d/10gySGfj0-pH1N2TeZWYU1H38OskzKC27/view",
+  "archive_size_bytes": 1866524821,
+  "central_directory_sha256": "58b7e1498950231594d5a6378d9cdf5d2dbfb26432771b34491f7042657e5658",
+  "directory_entries": 26740,
+  "file_entries": 26731,
+  "local_compared": 26731,
+  "missing": [],
+  "extra": [],
+  "size_crc_mismatches": [],
+  "splits": [
+    {
+      "resolution": 256,
+      "split": "test",
+      "optical": 1696,
+      "sar": 1696,
+      "pairs": 1696
+    },
+    {
+      "resolution": 256,
+      "split": "train",
+      "optical": 8044,
+      "sar": 8044,
+      "pairs": 8044
+    },
+    {
+      "resolution": 256,
+      "split": "val",
+      "optical": 952,
+      "sar": 952,
+      "pairs": 952
+    },
+    {
+      "resolution": 512,
+      "split": "test",
+      "optical": 424,
+      "sar": 424,
+      "pairs": 424
+    },
+    {
+      "resolution": 512,
+      "split": "train",
+      "optical": 2011,
+      "sar": 2011,
+      "pairs": 2011
+    },
+    {
+      "resolution": 512,
+      "split": "val",
+      "optical": 238,
+      "sar": 238,
+      "pairs": 238
+    }
+  ],
+  "full_archive_downloaded": false,
+  "full_archive_sha256_verified": false,
+  "test_image_contents_read": false,
+  "network_inference": false,
+  "official_scene_disjoint_split_verified": false,
+  "passed": true
+}
