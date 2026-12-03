@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "all952_prediction_and_source_hashes_checked": true,
+  "all_four_FSC_outputs_are_unmodified_subsets_of_predictions": true,
+  "all8_summary_rows_independently_recomputed": true,
+  "all_SR_denominators_952": true,
+  "GTclean_count_SR_equivalence_confirmed": true,
+  "max_independent_clipped_squared_error_difference": 0.0,
+  "correct_FSC_output_totals": {
+    "T05": 16078,
+    "original": 16149,
+    "adapter_A": 16307,
+    "complete": 7251
+  },
+  "no_test": true,
+  "no_training": true,
+  "source_sha256": "ded7bb2889ec8b8aeecbabf59e373860b064c728252ef9550a75b507b86b558f"
+}

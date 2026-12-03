@@ -1,0 +1,56 @@
+{
+  "protocol": {
+    "protocol": "frozen-our-predictions-FHReg-paper-formulas-vs-release-metrics-v1",
+    "date": "2026-12-03",
+    "base_revision": "622aec2d9db04a475a3cb98886c4ff6b88045e0d",
+    "source": "reports/window_oracle_v1/cache_freeze.json",
+    "prediction_source": "runs/light_fine_v1/validation_predictions",
+    "prediction_acceptance": "reports/light_fine_v1/evaluation_acceptance.json",
+    "prediction_results": "reports/light_fine_v1/pair_results.json",
+    "groups": [
+      "T05",
+      "original",
+      "adapter_A",
+      "complete"
+    ],
+    "output": "reports/fhreg_metric_recheck_v1",
+    "private": "runs/fhreg_metric_recheck_v1",
+    "official_root": "runs/sar_references_v1/GUSO",
+    "official_revision": "f3e5420d59902edd025f06159b9a2b2320ea51d4",
+    "stages": [
+      "original_affine_RANSAC_inliers",
+      "official_FSC_affine3"
+    ],
+    "FSC": "call unmodified official FSC(rawsource,rawtarget,affine,3,Point); internal2000 iterations, numpy seed0; no GT passed; gracefully report failure on short/invalid return or numerical exception, never silently exclude pair",
+    "dataset": "same frozen952 validation pairs in original256 coordinates, original saved transforms; NOT paperOS662pairs/twoaffines/1324test; no new image/transform or test use",
+    "paper_metrics": "Eq18 mean NCM(error<3); Eq19 sumNCM/sumNIM using initial match count as printed equation; Eq20 sumNCM/sumNOM; Eq21 root of pooled per-match min(error,5)^2; report raw integer sums",
+    "paper_SR_ambiguity": "Eq17 says registration_error<5 but does not explicitly specify the per-pair error computation. Report clipped-correspondence-RMSE SR5 as a labeled operational assumption and untruncated-correspondence SR5 as supplement, never call either verified exact paperSR",
+    "released_metrics": "unmodified zero_shot_msaw_os logic: afterFSC GTclean(error<3), unique target, require>=3; RMSE only on GTclean or fallback5; SR threshold<3; arithmeticmean perpairRMSE/NCM/precision/recall; recall denominatorGTcleaninitial",
+    "independent_evaluation": "retain original probe SR3/5 plus evaluate each FSC matrix on same independent probes without GT-dependent correspondence cleaning; all952 denominator",
+    "workers": 4,
+    "no_training": true,
+    "no_network_inference": true,
+    "no_test": true,
+    "no_hyperparameter_scan": true,
+    "GT": "posthoc metrics only, never provided to FSC or RANSAC; GTcleaned results are not deployed transform estimates"
+  },
+  "input_sha256": {
+    "configs/fhreg_metric_recheck_v1.json": "44bc132e0fc7e884bb2a50ffd2c08cc8f64d78920b777379623e2a6f03a4bf03",
+    "sglm/fhreg_metric_rules.py": "5c56c49532b1928007ede6eec7fc09df66173025be1551e1d0ccb273349c2d2c",
+    "scripts/recheck_fhreg_metric_rules.py": "3227a252b31fbf101bc6f3c9734b9e8a7b2a1eaff82b5340015656a5a04d2f8f",
+    "reports/window_oracle_v1/cache_freeze.json": "8141dd289e4f615765fa013df7629265e07af7579716e5d0da60b51e804f2b8a",
+    "reports/light_fine_v1/evaluation_acceptance.json": "13e2660fb8c398daad248bd90fb3703ad5af61d72b382d18909bafef54fe4388",
+    "reports/light_fine_v1/pair_results.json": "a7d3ca687da09bffd7736bf09946741d292a853c71eda7502cbb83932f106bc7",
+    "runs/sar_references_v1/GUSO/utils/fsc.py": "034fe60cb132659019611b994aeb72f91c380ecd341b81ba1b1ec0baae90152b",
+    "runs/sar_references_v1/GUSO/utils/rs_metrics.py": "19813801a2d052d4654bbbd461aef8c9b7d341b701d38ed9343dd2cbb26cde5b",
+    "runs/sar_references_v1/GUSO/zero_shot_msaw_os.py": "367c5789c7ac4daad3038bec454ef7bd3c248e70d00fb0601cdf630678f7b8d0"
+  },
+  "original_checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+  "model_checkpoint_sha256": {
+    "T05": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+    "original": "53008ebbff366dc85e69790dbfa45bf649b12bb65e7d3ee41e5b1f5e2d45f64d",
+    "adapter_A": "869cf9099c9390cfbdff4f40538ad7466972ee475c33f58b7492d861a24b47c4",
+    "complete": "afb0ffe47bafdcd46dfd258e948175e261d32182b587aea32070a647280aeb50"
+  },
+  "numpy": "2.2.6"
+}
