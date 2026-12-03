@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "purpose": "Correct user-facing protocol scope to method-independent and dataset-independent evaluation rules",
+  "files_sha256": {
+    "docs/GENERAL_REGISTRATION_EVALUATION_PROTOCOL_v1_zh.md": "a064d6013dea8555aad18c57c12d7738a818c5136d252c26c6ef22e4d4664e6c",
+    "configs/general_registration_experiment_template_v1.json": "d4789bd48f96519784d774176421c9213fcecb6c154f651aae7765062435fda7"
+  },
+  "user_document_matches_repository_general_document": true,
+  "project_specific_content_scan": "passed",
+  "experiment_template_json": "valid",
+  "historical_project_release_hashes_unchanged": true,
+  "training": false,
+  "inference": false,
+  "metrics_recalculated": false
+}

@@ -2,7 +2,7 @@
 
 **OS数据划分复核（2026-12-04）：** [官方原始分发＋7篇论文协议核查](reports/os_split_reaudit_v1/OSdataset官方划分与论文协议核查.md)确认256内置8044/952/1696、512内置2011/238/424；官方原始ZIP的26731个文件路径/大小/CRC与既有审计全部一致。项目7912为联合去重训练视图。GDROS和OSDM-MReg分别支持这两套split计数，但TAR、FHReg、SOMA及RBE-Flow的子集/域和评价不同，论文成绩不能直接混列；地理scene隔离仍未知。未训练、未跑测试，不修改冻结评价协议。
 
-**后续统一评价默认协议（2026-12-03）：** [光学–SAR配准统一评价协议v1.0](docs/UNIFIED_REGISTRATION_EVALUATION_PROTOCOL_v1_zh.md)，配置见[冻结JSON](configs/unified_registration_evaluation_v1.json)。主表采用952对固定验证、独立探针SR@5/3、公共完整仿射RANSAC与全样本失败分母；RMSE不截断且注明有效解范围。正式测速使用同24对、独占5090、CPU输入到RANSAC完整边界及固定线程。历史报告保持原口径；旧时延须按本版重测，GT筛点的FHReg脚本SR仅作补充匹配诊断。执行 `python scripts/verify_unified_evaluation_protocol.py --check-geometry` 校验。
+**通用评价协议（2026-12-04修订）：** [光学–SAR影像配准通用评价协议v1.0](docs/GENERAL_REGISTRATION_EVALUATION_PROTOCOL_v1_zh.md)规定与方法/数据集无关的评价定义、坐标、独立参考、失败处理、原生系统与公共几何两类比较，以及资源统计；具体参数单独填写[实验配置模板](configs/general_registration_experiment_template_v1.json)。此前含本项目模型和数据参数的[旧实施文档](docs/UNIFIED_REGISTRATION_EVALUATION_PROTOCOL_v1_zh.md)及[冻结配置](configs/unified_registration_evaluation_v1.json)保留为历史项目实施记录，不再作为通用版正文。现有实验数值不因文档修订改变。
 
 
 面向光学–SAR 影像配准的轻量稀疏匹配网络，按当前 **v0.1 设计材料**建立的首版 PyTorch 实现。

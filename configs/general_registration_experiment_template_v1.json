@@ -1,0 +1,86 @@
+{
+  "protocol": "光学–SAR影像配准通用评价协议 v1.0",
+  "experiment_id": null,
+  "comparison": {
+    "question": null,
+    "track": "native_system / common_geometry / controlled_ablation",
+    "primary_metric": null
+  },
+  "data": {
+    "dataset": null,
+    "version": null,
+    "train_manifest": null,
+    "validation_manifest": null,
+    "test_manifest": null,
+    "evaluation_pair_count": null,
+    "reference_type": null,
+    "independence_grouping": null
+  },
+  "coordinates": {
+    "source": null,
+    "target": null,
+    "direction": null,
+    "order": null,
+    "origin": null,
+    "pixel_center_convention": null,
+    "evaluation_frame": null,
+    "error_unit": null
+  },
+  "references": {
+    "evaluation_point_rule": null,
+    "mask_rule": null,
+    "interpolation": null,
+    "reference_hash": null,
+    "synthetic_transform_plan_if_used": null
+  },
+  "metrics": {
+    "pair_error": null,
+    "primary_threshold": null,
+    "secondary_thresholds": [],
+    "threshold_boundary": "strict_less_than",
+    "SR_denominator": "all_planned_pairs_including_method_failures",
+    "error_quantile_scope": "all_valid_evaluations_with_count_reported",
+    "quantile_method": null
+  },
+  "geometry": {
+    "track": null,
+    "model_if_used": null,
+    "estimator_if_used": null,
+    "parameters_if_used": {},
+    "seed_and_reset_if_used": null,
+    "invalid_output_policy": null
+  },
+  "timing": {
+    "boundary": null,
+    "device": null,
+    "exclusive_device": null,
+    "CPU_threads": null,
+    "batch_size": null,
+    "input_list": null,
+    "warmup": null,
+    "repeats": null,
+    "rounds": null,
+    "order": null,
+    "synchronization": null,
+    "memory_interface": null,
+    "precision_and_optimization": null,
+    "failure_timeout_policy": null
+  },
+  "method_registration": {
+    "method_id": null,
+    "code_version": null,
+    "weights_hash_if_used": null,
+    "training_sources": null,
+    "overlap_status": null,
+    "input_preprocessing": null,
+    "native_budget": null,
+    "native_thresholds": null,
+    "postprocessing": null,
+    "selection_rule": null
+  },
+  "statistics": {
+    "training_seeds_if_used": [],
+    "group_bootstrap_rule": null,
+    "confidence_interval_rule": null
+  }
+}
